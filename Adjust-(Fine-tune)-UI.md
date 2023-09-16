@@ -1,4 +1,4 @@
-Recently, [Supermerger](https://github.com/hako-mikan/sd-webui-supermerger) support Adjust (Fine tune) merge
+Recently, [Supermerger](https://github.com/hako-mikan/sd-webui-supermerger) support [Adjust (fine tune) merge](https://github.com/hako-mikan/sd-webui-supermerger/commit/ba4aa40dfb088f85e6c77542815df0c59baadb17)
 I've contributed its UI and also adapted it to Model Mixer.
 ![image](https://github.com/wkpark/sd-webui-model-mixer/assets/232347/147ade55-66b1-49aa-99c6-905988a602f9)
 
