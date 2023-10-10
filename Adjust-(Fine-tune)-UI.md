@@ -7,3 +7,5 @@ The Adjust UI is simple enough. you can control it's 7-values, IN, OUT, OUT2, Co
 after all merging is done, the Adjust (fine tune) is applied at the last stage.
 
 See also the details of Adjust at [Supermerger](https://github.com/hako-mikan/sd-webui-supermerger) document https://github.com/hako-mikan/sd-webui-supermerger/blob/main/elemental_en.md#adjust
+
+See also https://github.com/hako-mikan/sd-webui-cd-tuner made by supermerger's author
