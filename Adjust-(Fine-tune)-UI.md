@@ -4,7 +4,7 @@ I've contributed its UI and also adapted it to Model Mixer.
 ## new finetune (CD-Tuner style compatible)
 ![image](https://github.com/wkpark/sd-webui-model-mixer/assets/232347/0f2c21dd-9c8c-4703-bd91-ab8ed76894df)
 
-The Adjust UI is simple enough. you can control it's 7-values, IN, OUT, OUT2, Contrast, Brightness, COL1, COL2, COL3 by slider easily.
+The Adjust UI is simple enough. you can control it's 8-values, IN, OUT, OUT2, Contrast, Brightness, COL1, COL2, COL3 by slider easily.
 
 after all merging is done, the Adjust (fine tune) is applied at the last stage.
 
