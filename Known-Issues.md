@@ -1,1 +1,1 @@
-- Save the current model will not work properly after using LoRAs in your prompt: in this case, simply remove any LoRAs and set steps: 1 then generate an image. after that saving the current model will save a correct checkpoint.
+- ~~Save the current model will not work properly after using LoRAs in your prompt: in this case, simply remove any LoRAs and set steps: 1 then generate an image. after that saving the current model will save a correct checkpoint.~~ - fixed v1.0.2
