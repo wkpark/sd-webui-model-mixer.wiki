@@ -27,6 +27,9 @@ and you can test classifiers by upload or drop a image and click `"Test Image Sc
 It uses Hyperactive optimizer
 ![image](https://github.com/wkpark/sd-webui-model-mixer/assets/232347/7fb701ce-9b0d-41f6-86e0-fa9dd1d99672)
 
+![image](https://github.com/wkpark/sd-webui-model-mixer/assets/232347/70cc5db3-464a-4fab-8534-8beb5ff7fd19)
+Please see https://github.com/SimonBlanke/Hyperactive?tab=readme-ov-file#overview
+
 ## Options
 ![image](https://github.com/wkpark/sd-webui-model-mixer/assets/232347/f70c8ec7-f88b-416d-8e4f-dd5921fe72f5)
 - Search Time Limit (min): Limit execution time in min. default: 10 min.
