@@ -2,7 +2,7 @@
 
 ### Extract Method
 #### Extract merged LoRAs
-If you generate an image with LoRAs included in the prompt, the current model you've selected(or a merged) model will include the weights or LoRAs. This feature extracts the weights of the currently included LORAs and stores them as a LoRA/LyCORIS(locon) file.
+If you generate an image with LoRAs included in the prompt, the current model you've selected(or a merged) model will include the weights or LoRAs. This feature extracts the weights of the currently included LoRAs and stores them as a LoRA/LyCORIS(locon) file.
 #### Difference between base and current
 This feature will save the difference between two selected models as a LoRA or Locon. the second selected model could be the currently used model(or merged model)
 
