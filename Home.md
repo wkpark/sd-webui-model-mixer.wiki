@@ -1,7 +1,11 @@
 # Checkpoint Model-Mixer extension
 
 ## Basic
-- Currently, only Weight-Sum, Add-Difference modes are supported.
+- Weight-Sum, Add-Difference modes are supported.
+- Additional calculation modes
+  - Rebasin mode
+  - [[Cosine merge]] mode, Simple Cosine merge
+  - Inv. Cosine merge mode, Inv. Simple Cosine merge
 - Multiple model mixer/merger, up to 5 models,
   - Model A - Model base
   - Base model - used for Add-Difference: traditionally, in the `A + (B - C) × alpha` recipe, `base model` is the `C`
