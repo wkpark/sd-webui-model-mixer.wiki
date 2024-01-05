@@ -14,7 +14,7 @@ original code.
             theta_0[key] = weighted_sum(theta_0[key], theta_1[key], k) # k is a tensor
 ~~~
 
-Cosine merge and Simple Cosine merge
+Cosine merge and Simple Cosine merge (used by Model-Mixer)
 ~~~python
            ...
            simab = torch.nn.functional.cosine_similarity(theta_a, theta_b, dim=0).abs() # use abs()
@@ -24,7 +24,7 @@ Cosine merge and Simple Cosine merge
             theta_0[key] = weighted_sum(theta_0[key], theta_1[key], k) # k is a float if Simple Cosne
 ~~~
 
-Inv. Cosine merge (Cosine distance)
+Inv. Cosine merge (Cosine distance) (used by Model-Mixer)
 ~~~python
            ...
            simab = torch.nn.functional.cosine_similarity(theta_a, theta_b, dim=0).abs() # use abs()
