@@ -43,7 +43,7 @@ Please see https://github.com/SimonBlanke/Hyperactive?tab=readme-ov-file#overvie
 - click `Reset Optimizer` to remove the current optimizer's internal variables.
 
 ## Notes
-Currently, AutoMeger only support MBW(Merge Block Weights) mode.
+for old Model Mixer, AutoMeger only support MBW(Merge Block Weights) mode.
 
 
 
