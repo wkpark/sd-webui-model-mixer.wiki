@@ -41,3 +41,9 @@ Please see https://github.com/SimonBlanke/Hyperactive?tab=readme-ov-file#overvie
 ## Interrupt, Reset
 - click `Interrupt button` to stop the current optimizer job.
 - click `Reset Optimizer` to remove the current optimizer's internal variables.
+
+## Notes
+Currently, AutoMeger only support MBW(Merge Block Weights) mode.
+
+
+
