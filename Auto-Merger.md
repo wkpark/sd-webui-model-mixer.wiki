@@ -45,5 +45,21 @@ Please see https://github.com/SimonBlanke/Hyperactive?tab=readme-ov-file#overvie
 ## Notes
 for old Model Mixer, AutoMeger only support MBW(Merge Block Weights) mode.
 
+## Optimizer Methods
+### Basics
+Convex vs Non-Convex:
+https://nbviewer.org/github/SimonBlanke/hyperactive-tutorial/blob/main/notebooks/hyperactive_tutorial.ipynb#convex
+
+### Hill Climbing Optimizer
+https://github.com/SimonBlanke/Hyperactive/blob/master/examples/optimization_techniques/hill_climbing.py
+
+- ***Local*** Optimizer to maximize score.
+
+### Repulsing Hill Climbing optimizer
+ https://github.com/SimonBlanke/Hyperactive/blob/master/examples/optimization_techniques/repulsing_hill_climbing.py
+
+- ***Local*** optimzer + `"The repulsing hill climbing optimizer tries to improve how hill climbing solves non-convex objective functions."`
+
+
 
 
