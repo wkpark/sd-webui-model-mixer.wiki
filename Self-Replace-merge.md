@@ -1,4 +1,4 @@
-Self/Replace merge is supported to multifly alpha
+Self/Replace merges are supported to multifly alpha
 - to itself(model A: theta0) - Self : result = model_A * alpha = model_A * alpha + model_B * 0
 - to model B and replace merged result - Replace : result = model_B * alpha = model_A * 0 + model_B * alpha
 
