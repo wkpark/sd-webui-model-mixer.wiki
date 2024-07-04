@@ -2,6 +2,7 @@
 
 ## Basic
 - Weight-Sum, Add-Difference modes are supported.
+  - additional merge method: [[Dare merge]], [[Self Replace merge]]
 - Additional calculation modes
   - Rebasin mode (with no iteration)
   - [[Cosine merge]] mode, Simple Cosine merge
